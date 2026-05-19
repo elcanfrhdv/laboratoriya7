@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    //tap1
+    <input type="text" id="yazi">
+<button onclick="goster()">Göstər</button>
+
+<p id="netice"></p>
+<br><br>
+//tap2
+<input type="number" id="a">
+<input type="number" id="b">
+
+<button onclick="hesabla('+')">+</button>
+<button onclick="hesabla('-')">-</button>
+
+<p id="netice"></p>
+<br><br>
+//tap3
+<p id="say">0</p>
+
+<button onclick="artir()">Artır</button>
+<button onclick="azalt()">Azalt</button>
+<br><br>
+//tap4
+
+    <script src="lab7.js"></script>
+    <!-- 
+    <input type="text" id="yazi">
+    <button onclick="goster()">Göstər</button>
+
+    <p id="netice"></p>
+    <br><br>
+    <input type="number" id="eded1" >
+    <input type="number" id="eded2" >
+
+    <br><br>
+
+    <button onclick="topla()">+</button>
+    <button onclick="cix()">-</button>
+
+    <p id="netice"></p>
+    <br><br>
+    <p id="say">0</p>
+
+    <button onclick="artir()">Artır</button>
+    <button onclick="azalt()">Azalt</button>
+
+     <script>
+        //tap1
+        function goster() {
+            var metn = document.getElementById("yazi").value;
+            document.getElementById("netice").innerHTML = metn;
+        }
+        //tap2
+        function topla() {
+            let a = Number(document.getElementById("eded1").value);
+            let b = Number(document.getElementById("eded2").value);
+            let cavab = a + b;
+            document.getElementById("netice").innerHTML = cavab;
+        }
+         function cix() {
+            let a = Number(document.getElementById("eded1").value);
+            let b = Number(document.getElementById("eded2").value);
+            let cavab = a - b;
+            document.getElementById("netice").innerHTML = cavab;
+        }
+        
+        var say = 0;
+
+function artir() {
+    say++;
+    document.getElementById("say").innerHTML = say;
+}
+
+function azalt() {
+    say--;
+    document.getElementById("say").innerHTML = say;
+}
+
+        var n = 8;
+        var faktorial = 1;
+
+        for (var i = 1; i <= n; i++) {
+            faktorial = faktorial * i;
+        }
+
+        console.log(faktorial);
+    </script>
+ -->
+
+</body>
+</html>
